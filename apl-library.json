@@ -1,0 +1,20 @@
+{
+  "name": "jumpssh",
+  "package": "jumpssh",
+  "version": "1.0.0",
+  "title": "مكتبة jumpssh للغة APL",
+  "description": "مكتبة jumpssh للغة APL. كلمات عربية للغة APL تلف حزمة jumpssh.",
+  "entry": "jumpssh_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jumpssh"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jumpssh"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jumpssh"
+}
